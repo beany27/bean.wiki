@@ -1,0 +1,3 @@
+Welcome to the bean wiki!
+[AAAAAAAAAAAAAAAAAA DEPRESSION, ANXIETY, INSOMIA.docx](https://github.com/beany27/bean/files/8378572/AAAAAAAAAAAAAAAAAA.DEPRESSION.ANXIETY.INSOMIA.docx)
+
